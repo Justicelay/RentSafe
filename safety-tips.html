@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Tips - RentSafe Ghana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>Rent<span class="logo-accent">Safe</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="index.html#listings">Listings</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-buttons">
+                <a href="index.html" class="btn btn-outline">Login</a>
+                <a href="index.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header safety-header">
+        <div class="container">
+            <h1><i class="fas fa-shield-alt"></i> Safety Tips</h1>
+            <p>Stay safe while searching for your new home in Ghana</p>
+        </div>
+    </section>
+
+    <!-- Safety Tips Content -->
+    <section class="safety-page">
+        <div class="container">
+            <div class="safety-intro">
+                <div class="intro-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h2>Your Safety is Our Priority</h2>
+                <p>Unfortunately, rental scams exist. At RentSafe, we work hard to verify all listings and landlords, but we also want you to be informed. Follow these tips to protect yourself.</p>
+            </div>
+
+            <div class="safety-grid">
+                <div class="safety-card danger">
+                    <div class="safety-card-header">
+                        <i class="fas fa-times-circle"></i>
+                        <h3>Red Flags to Watch For</h3>
+                    </div>
+                    <ul class="safety-list">
+                        <li>
+                            <i class="fas fa-exclamation"></i>
+                            <div>
+                                <strong>Payment before inspection</strong>
+                                <p>Never pay any money before physically seeing the property</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-exclamation"></i>
+                            <div>
+                                <strong>Prices too good to be true</strong>
+                                <p>If a luxury property costs much less than similar ones, be suspicious</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-exclamation"></i>
+                            <div>
+                                <strong>Pressure to pay quickly</strong>
+                                <p>Scammers create urgency. Legitimate landlords give you time to decide</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-exclamation"></i>
+                            <div>
+                                <strong>Refusing to meet in person</strong>
+                                <p>If they always have excuses for not showing the property, walk away</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-exclamation"></i>
+                            <div>
+                                <strong>Requests for mobile money before viewing</strong>
+                                <p>Don't send money to "hold" a property you haven't seen</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="safety-card success">
+                    <div class="safety-card-header">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Safe Practices</h3>
+                    </div>
+                    <ul class="safety-list">
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Always inspect first</strong>
+                                <p>Visit the property in person before making any payment</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Verify landlord identity</strong>
+                                <p>Look for the verified badge and check their profile</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Use in-app messaging</strong>
+                                <p>Keep all communications on RentSafe for documentation</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Bring someone along</strong>
+                                <p>Take a friend or family member when visiting properties</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Get everything in writing</strong>
+                                <p>Ensure all agreements are documented before payment</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="safety-section">
+                <h2><i class="fas fa-clipboard-check"></i> Before You Pay</h2>
+                <div class="checklist-grid">
+                    <div class="checklist-item">
+                        <div class="check-icon"><i class="fas fa-check"></i></div>
+                        <p>Have you physically visited and inspected the property?</p>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="check-icon"><i class="fas fa-check"></i></div>
+                        <p>Have you verified the landlord's identity through RentSafe?</p>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="check-icon"><i class="fas fa-check"></i></div>
+                        <p>Do you have a signed tenancy agreement?</p>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="check-icon"><i class="fas fa-check"></i></div>
+                        <p>Are the rent and deposit amounts clearly stated?</p>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="check-icon"><i class="fas fa-check"></i></div>
+                        <p>Do you know the landlord's full name and contact details?</p>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="check-icon"><i class="fas fa-check"></i></div>
+                        <p>Have you checked the neighborhood at different times?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="safety-section">
+                <h2><i class="fas fa-phone-alt"></i> During Inspection</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <i class="fas fa-users"></i>
+                        <h4>Don't Go Alone</h4>
+                        <p>Always bring a friend, family member, or trusted person with you when viewing properties.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-sun"></i>
+                        <h4>Visit During Daylight</h4>
+                        <p>Schedule inspections during daytime hours for better visibility and safety.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h4>Share Your Location</h4>
+                        <p>Let someone know where you're going and share your live location.</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-camera"></i>
+                        <h4>Take Photos</h4>
+                        <p>Document the property condition with photos and videos during your visit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="report-section">
+                <div class="report-content">
+                    <i class="fas fa-flag"></i>
+                    <div>
+                        <h3>See Something Suspicious?</h3>
+                        <p>Help us keep RentSafe safe. Report fake listings, suspicious behavior, or scam attempts immediately.</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-danger">
+                        <i class="fas fa-exclamation-circle"></i> Report Now
+                    </a>
+                </div>
+            </div>
+
+            <div class="emergency-contacts">
+                <h2><i class="fas fa-phone-volume"></i> Emergency Contacts in Ghana</h2>
+                <div class="contacts-grid">
+                    <div class="contact-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Ghana Police Service</h4>
+                        <p class="phone">191 or 18555</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-fire-extinguisher"></i>
+                        <h4>Fire Service</h4>
+                        <p class="phone">192</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-ambulance"></i>
+                        <h4>Ambulance Service</h4>
+                        <p class="phone">193</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-headset"></i>
+                        <h4>RentSafe Support</h4>
+                        <p class="phone">+233 30 123 4567</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>Rent<span class="logo-accent">Safe</span></span>
+                    </a>
+                    <p>Find verified houses for rent near you—fast, transparent, and stress-free.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>For Tenants</h4>
+                    <a href="search-properties.html">Search Properties</a>
+                    <a href="how-it-works.html">How It Works</a>
+                    <a href="safety-tips.html">Safety Tips</a>
+                    <a href="faqs.html">FAQs</a>
+                </div>
+                <div class="footer-links">
+                    <h4>For Landlords</h4>
+                    <a href="post-property.html">Post Property</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="verification.html">Verification</a>
+                    <a href="resources.html">Resources</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RentSafe Ghana. All rights reserved. <p>Designed & Developed by PH Technologies</p></p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .page-header {
+            background: var(--gradient-primary);
+            padding: 8rem 1.5rem 4rem;
+            text-align: center;
+            color: var(--white);
+        }
+        .safety-header {
+            background: linear-gradient(135deg, #dc2626 0%, #f97316 100%);
+        }
+        .page-header h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .page-header h1 i {
+            margin-right: 0.5rem;
+        }
+        .page-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .safety-page {
+            padding: 4rem 0;
+        }
+        .safety-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+        .intro-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #f59e0b 0%, #f97316 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+        .intro-icon i {
+            font-size: 2rem;
+            color: var(--white);
+        }
+        .safety-intro p {
+            color: var(--gray-600);
+            font-size: 1.1rem;
+        }
+        .safety-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        .safety-card {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            padding: 2rem;
+            box-shadow: var(--shadow-lg);
+        }
+        .safety-card.danger {
+            border-top: 4px solid #ef4444;
+        }
+        .safety-card.success {
+            border-top: 4px solid #10b981;
+        }
+        .safety-card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .safety-card.danger .safety-card-header i {
+            font-size: 2rem;
+            color: #ef4444;
+        }
+        .safety-card.success .safety-card-header i {
+            font-size: 2rem;
+            color: #10b981;
+        }
+        .safety-list {
+            list-style: none;
+        }
+        .safety-list li {
+            display: flex;
+            gap: 1rem;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--gray-100);
+        }
+        .safety-list li:last-child {
+            border-bottom: none;
+        }
+        .safety-card.danger .safety-list li i {
+            color: #ef4444;
+            margin-top: 0.25rem;
+        }
+        .safety-card.success .safety-list li i {
+            color: #10b981;
+            margin-top: 0.25rem;
+        }
+        .safety-list li strong {
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+        .safety-list li p {
+            color: var(--gray-500);
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        .safety-section {
+            margin-bottom: 4rem;
+        }
+        .safety-section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .safety-section h2 i {
+            color: var(--primary);
+            margin-right: 0.5rem;
+        }
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.5rem;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+        }
+        .check-icon {
+            width: 30px;
+            height: 30px;
+            background: #10b981;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .check-icon i {
+            color: var(--white);
+            font-size: 0.8rem;
+        }
+        .checklist-item p {
+            margin: 0;
+            color: var(--gray-700);
+        }
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+        }
+        .tip-card {
+            text-align: center;
+            padding: 2rem;
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow);
+        }
+        .tip-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .tip-card h4 {
+            margin-bottom: 0.5rem;
+        }
+        .tip-card p {
+            color: var(--gray-500);
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        .report-section {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-radius: var(--radius-xl);
+            padding: 2rem;
+            margin-bottom: 4rem;
+        }
+        .report-content {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .report-content > i {
+            font-size: 3rem;
+            color: #f59e0b;
+        }
+        .report-content > div {
+            flex: 1;
+            min-width: 250px;
+        }
+        .report-content h3 {
+            margin-bottom: 0.25rem;
+        }
+        .report-content p {
+            color: var(--gray-600);
+            margin: 0;
+        }
+        .btn-danger {
+            background: #ef4444;
+            color: var(--white);
+        }
+        .btn-danger:hover {
+            background: #dc2626;
+        }
+        .emergency-contacts h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .emergency-contacts h2 i {
+            color: #ef4444;
+        }
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        .contact-card {
+            text-align: center;
+            padding: 2rem;
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow);
+        }
+        .contact-card i {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .contact-card h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+        .contact-card .phone {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 0;
+        }
+        @media (max-width: 768px) {
+            .safety-grid {
+                grid-template-columns: 1fr;
+            }
+            .report-content {
+                text-align: center;
+                justify-content: center;
+            }
+        }
+    </style>
+    
+    <script>
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+            
+            const menuBtn = document.querySelector('.mobile-menu-btn i');
+            if (menuBtn) {
+                if (navLinks.classList.contains('active')) {
+                    menuBtn.classList.remove('fa-bars');
+                    menuBtn.classList.add('fa-times');
+                } else {
+                    menuBtn.classList.remove('fa-times');
+                    menuBtn.classList.add('fa-bars');
+                }
+            }
+        }
+    </script>
+</body>
+</html>

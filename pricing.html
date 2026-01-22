@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - RentSafe Ghana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>Rent<span class="logo-accent">Safe</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#listings">Listings</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-buttons">
+                <a href="index.html" class="btn btn-outline">Login</a>
+                <a href="index.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header pricing-header">
+        <div class="container">
+            <h1><i class="fas fa-tags"></i> Simple, Transparent Pricing</h1>
+            <p>Choose the plan that works best for your rental business</p>
+        </div>
+    </section>
+
+    <!-- Pricing Content -->
+    <section class="pricing-page">
+        <div class="container">
+            <div class="pricing-toggle">
+                <span class="toggle-label active">Monthly</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="toggle-slider"></span>
+                </label>
+                <span class="toggle-label">Yearly <span class="save-badge">Save 20%</span></span>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Free Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header-card">
+                        <h3>Basic</h3>
+                        <p>Perfect for getting started</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">GH₵</span>
+                        <span class="price">0</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 1 Property Listing</li>
+                        <li><i class="fas fa-check"></i> Up to 5 Photos</li>
+                        <li><i class="fas fa-check"></i> Basic Support</li>
+                        <li><i class="fas fa-check"></i> In-app Messaging</li>
+                        <li><i class="fas fa-check"></i> Verified Badge</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Featured Placement</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Priority Support</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Analytics</li>
+                    </ul>
+                    <a href="index.html" class="btn btn-outline btn-block">Get Started Free</a>
+                </div>
+
+                <!-- Standard Plan -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header-card">
+                        <h3>Standard</h3>
+                        <p>Best for active landlords</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">GH₵</span>
+                        <span class="price" data-monthly="99" data-yearly="79">99</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 5 Property Listings</li>
+                        <li><i class="fas fa-check"></i> Up to 15 Photos per listing</li>
+                        <li><i class="fas fa-check"></i> Priority Support</li>
+                        <li><i class="fas fa-check"></i> In-app Messaging</li>
+                        <li><i class="fas fa-check"></i> Verified Badge</li>
+                        <li><i class="fas fa-check"></i> Featured for 7 days/month</li>
+                        <li><i class="fas fa-check"></i> Basic Analytics</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Social Media Promotion</li>
+                    </ul>
+                    <a href="index.html" class="btn btn-primary btn-block">Choose Standard</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header-card">
+                        <h3>Premium</h3>
+                        <p>For property managers & agents</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">GH₵</span>
+                        <span class="price" data-monthly="249" data-yearly="199">249</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited Property Listings</li>
+                        <li><i class="fas fa-check"></i> Up to 30 Photos + Video</li>
+                        <li><i class="fas fa-check"></i> 24/7 Dedicated Support</li>
+                        <li><i class="fas fa-check"></i> In-app Messaging</li>
+                        <li><i class="fas fa-check"></i> Premium Verified Badge</li>
+                        <li><i class="fas fa-check"></i> Always Featured</li>
+                        <li><i class="fas fa-check"></i> Advanced Analytics</li>
+                        <li><i class="fas fa-check"></i> Social Media Promotion</li>
+                    </ul>
+                    <a href="index.html" class="btn btn-outline btn-block">Choose Premium</a>
+                </div>
+            </div>
+
+            <!-- Feature Comparison -->
+            <div class="comparison-section">
+                <h2>Feature Comparison</h2>
+                <div class="comparison-table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Basic</th>
+                                <th>Standard</th>
+                                <th>Premium</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Property Listings</td>
+                                <td>1</td>
+                                <td>5</td>
+                                <td>Unlimited</td>
+                            </tr>
+                            <tr>
+                                <td>Photos per Listing</td>
+                                <td>5</td>
+                                <td>15</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td>Video Tours</td>
+                                <td><i class="fas fa-times text-danger"></i></td>
+                                <td><i class="fas fa-times text-danger"></i></td>
+                                <td><i class="fas fa-check text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Featured Placement</td>
+                                <td><i class="fas fa-times text-danger"></i></td>
+                                <td>7 days/month</td>
+                                <td>Always</td>
+                            </tr>
+                            <tr>
+                                <td>Analytics Dashboard</td>
+                                <td><i class="fas fa-times text-danger"></i></td>
+                                <td>Basic</td>
+                                <td>Advanced</td>
+                            </tr>
+                            <tr>
+                                <td>Social Media Promotion</td>
+                                <td><i class="fas fa-times text-danger"></i></td>
+                                <td><i class="fas fa-times text-danger"></i></td>
+                                <td><i class="fas fa-check text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Support</td>
+                                <td>Email</td>
+                                <td>Priority</td>
+                                <td>24/7 Dedicated</td>
+                            </tr>
+                            <tr>
+                                <td>Response Time</td>
+                                <td>48 hours</td>
+                                <td>12 hours</td>
+                                <td>1 hour</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Payment Methods -->
+            <div class="payment-methods">
+                <h3>Accepted Payment Methods</h3>
+                <div class="payment-icons">
+                    <div class="payment-icon">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/200px-Visa_Inc._logo.svg.png" alt="Visa">
+                    </div>
+                    <div class="payment-icon">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/200px-Mastercard-logo.svg.png" alt="Mastercard">
+                    </div>
+                    <div class="payment-icon momo">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>MTN MoMo</span>
+                    </div>
+                    <div class="payment-icon momo vodafone">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Vodafone Cash</span>
+                    </div>
+                    <div class="payment-icon momo airtel">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>AirtelTigo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ -->
+            <div class="pricing-faq">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item-simple">
+                        <h4>Can I upgrade or downgrade my plan?</h4>
+                        <p>Yes! You can change your plan at any time. If upgrading, you'll pay the prorated difference. If downgrading, the change takes effect at the end of your billing cycle.</p>
+                    </div>
+                    <div class="faq-item-simple">
+                        <h4>Is there a refund policy?</h4>
+                        <p>We offer a 7-day money-back guarantee for all paid plans. If you're not satisfied, contact us within 7 days for a full refund.</p>
+                    </div>
+                    <div class="faq-item-simple">
+                        <h4>Do I need a credit card for the free plan?</h4>
+                        <p>No! The Basic plan is completely free with no credit card required. Just sign up and start listing your property.</p>
+                    </div>
+                    <div class="faq-item-simple">
+                        <h4>What happens when my subscription expires?</h4>
+                        <p>Your listings remain visible but you won't be able to add new ones or access premium features until you renew.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>Rent<span class="logo-accent">Safe</span></span>
+                    </a>
+                    <p>Find verified houses for rent near you—fast, transparent, and stress-free.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>For Tenants</h4>
+                    <a href="search-properties.html">Search Properties</a>
+                    <a href="how-it-works.html">How It Works</a>
+                    <a href="safety-tips.html">Safety Tips</a>
+                    <a href="faqs.html">FAQs</a>
+                </div>
+                <div class="footer-links">
+                    <h4>For Landlords</h4>
+                    <a href="post-property.html">Post Property</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="verification.html">Verification</a>
+                    <a href="resources.html">Resources</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RentSafe Ghana. All rights reserved. <p>Designed & Developed by PH Technologies</p></p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .page-header {
+            background: var(--gradient-primary);
+            padding: 8rem 1.5rem 4rem;
+            text-align: center;
+            color: var(--white);
+        }
+        .pricing-header {
+            background: linear-gradient(135deg, #7c3aed 0%, #2563eb 100%);
+        }
+        .page-header h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .pricing-page {
+            padding: 4rem 0;
+        }
+        .pricing-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        .toggle-label {
+            font-weight: 600;
+            color: var(--gray-500);
+        }
+        .toggle-label.active {
+            color: var(--gray-900);
+        }
+        .toggle-switch {
+            position: relative;
+            width: 60px;
+            height: 32px;
+        }
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            inset: 0;
+            background: var(--gray-300);
+            border-radius: 32px;
+            transition: 0.3s;
+        }
+        .toggle-slider:before {
+            content: '';
+            position: absolute;
+            height: 24px;
+            width: 24px;
+            left: 4px;
+            bottom: 4px;
+            background: white;
+            border-radius: 50%;
+            transition: 0.3s;
+        }
+        .toggle-switch input:checked + .toggle-slider {
+            background: var(--primary);
+        }
+        .toggle-switch input:checked + .toggle-slider:before {
+            transform: translateX(28px);
+        }
+        .save-badge {
+            background: var(--success);
+            color: white;
+            font-size: 0.7rem;
+            padding: 0.2rem 0.5rem;
+            border-radius: 20px;
+            margin-left: 0.5rem;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .pricing-card {
+            background: var(--white);
+            border-radius: var(--radius-2xl);
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: transform 0.3s;
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        .pricing-card.popular {
+            border: 3px solid var(--primary);
+            transform: scale(1.05);
+        }
+        .pricing-card.popular:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+        .pricing-header-card {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .pricing-header-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.25rem;
+        }
+        .pricing-header-card p {
+            color: var(--gray-500);
+            font-size: 0.9rem;
+        }
+        .pricing-amount {
+            text-align: center;
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--gray-200);
+            border-bottom: 1px solid var(--gray-200);
+            margin-bottom: 1.5rem;
+        }
+        .pricing-amount .currency {
+            font-size: 1.25rem;
+            font-weight: 600;
+            vertical-align: top;
+        }
+        .pricing-amount .price {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--gray-900);
+        }
+        .pricing-amount .period {
+            color: var(--gray-500);
+        }
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        .pricing-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.625rem 0;
+            color: var(--gray-700);
+        }
+        .pricing-features li i {
+            color: var(--success);
+        }
+        .pricing-features li.disabled {
+            color: var(--gray-400);
+        }
+        .pricing-features li.disabled i {
+            color: var(--gray-300);
+        }
+        .comparison-section {
+            margin-top: 5rem;
+        }
+        .comparison-section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .comparison-table-wrapper {
+            overflow-x: auto;
+        }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        .comparison-table th,
+        .comparison-table td {
+            padding: 1rem 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid var(--gray-100);
+        }
+        .comparison-table th {
+            background: var(--gray-50);
+            font-weight: 600;
+        }
+        .comparison-table td:first-child {
+            text-align: left;
+            font-weight: 500;
+        }
+        .text-success { color: var(--success); }
+        .text-danger { color: var(--gray-300); }
+        .payment-methods {
+            text-align: center;
+            margin-top: 4rem;
+            padding: 3rem;
+            background: var(--gray-50);
+            border-radius: var(--radius-2xl);
+        }
+        .payment-methods h3 {
+            margin-bottom: 1.5rem;
+        }
+        .payment-icons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .payment-icon {
+            height: 40px;
+            display: flex;
+            align-items: center;
+        }
+        .payment-icon img {
+            height: 100%;
+            width: auto;
+        }
+        .payment-icon.momo {
+            background: #ffcb05;
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius);
+            color: #333;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+        .payment-icon.vodafone {
+            background: #e60000;
+            color: white;
+        }
+        .payment-icon.airtel {
+            background: #ff3333;
+            color: white;
+        }
+        .pricing-faq {
+            margin-top: 4rem;
+        }
+        .pricing-faq h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        .faq-item-simple {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+        }
+        .faq-item-simple h4 {
+            margin-bottom: 0.75rem;
+            color: var(--gray-900);
+        }
+        .faq-item-simple p {
+            color: var(--gray-600);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        @media (max-width: 1024px) {
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+            }
+            .pricing-card.popular {
+                transform: none;
+                order: -1;
+            }
+            .faq-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <script>
+        document.getElementById('billingToggle').addEventListener('change', function() {
+            const prices = document.querySelectorAll('.price[data-monthly]');
+            const labels = document.querySelectorAll('.toggle-label');
+            
+            if (this.checked) {
+                prices.forEach(p => p.textContent = p.dataset.yearly);
+                labels[0].classList.remove('active');
+                labels[1].classList.add('active');
+            } else {
+                prices.forEach(p => p.textContent = p.dataset.monthly);
+                labels[0].classList.add('active');
+                labels[1].classList.remove('active');
+            }
+        });
+        
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+            
+            const menuBtn = document.querySelector('.mobile-menu-btn i');
+            if (menuBtn) {
+                if (navLinks.classList.contains('active')) {
+                    menuBtn.classList.remove('fa-bars');
+                    menuBtn.classList.add('fa-times');
+                } else {
+                    menuBtn.classList.remove('fa-times');
+                    menuBtn.classList.add('fa-bars');
+                }
+            }
+        }
+    </script>
+</body>
+</html>

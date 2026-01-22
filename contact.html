@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - RentSafe Ghana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>Rent<span class="logo-accent">Safe</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#listings">Listings</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-buttons">
+                <a href="index.html" class="btn btn-outline">Login</a>
+                <a href="index.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header contact-header">
+        <div class="container">
+            <h1><i class="fas fa-envelope"></i> Contact Us</h1>
+            <p>We're here to help. Reach out anytime!</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-page">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name *</label>
+                                <input type="text" placeholder="Kofi" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name *</label>
+                                <input type="text" placeholder="Mensah" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address *</label>
+                            <input type="email" placeholder="kofi@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+233 XX XXX XXXX">
+                        </div>
+                        <div class="form-group">
+                            <label>Subject *</label>
+                            <select required>
+                                <option value="">Select a topic</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Technical Support</option>
+                                <option value="billing">Billing Question</option>
+                                <option value="report">Report a Problem</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message *</label>
+                            <textarea rows="5" placeholder="Tell us how we can help..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Visit Us</h4>
+                        <p>14 Independence Avenue<br>North Ridge, Accra<br>Ghana</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Call Us</h4>
+                        <p>Main: +233 30 123 4567<br>Support: +233 24 567 8901<br>Mon-Fri, 8am-6pm</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email Us</h4>
+                        <p>General: hello@rentsafe.com.gh<br>Support: support@rentsafe.com.gh<br>Press: press@rentsafe.com.gh</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h4>Live Chat</h4>
+                        <p>Available 24/7 on our website and app for instant support.</p>
+                        <a href="#" class="btn btn-outline btn-sm">Start Chat</a>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="social-card">
+                        <h4>Follow Us</h4>
+                        <div class="social-links-large">
+                            <a href="#" class="social-link facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link linkedin">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-section">
+                <h2>Find Us</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.7229088391!2d-0.18697068523895!3d5.5600418955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9084b2b7a773%3A0x40ae29!2sNorth%20Ridge%2C%20Accra!5e0!3m2!1sen!2sgh!4v1620000000000" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0; border-radius: 16px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- FAQ Quick Links -->
+            <div class="quick-help">
+                <h2>Quick Help</h2>
+                <div class="quick-help-grid">
+                    <a href="faqs.html" class="quick-help-card">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>FAQs</h4>
+                        <p>Find answers to common questions</p>
+                    </a>
+                    <a href="safety-tips.html" class="quick-help-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Safety Tips</h4>
+                        <p>Stay safe while renting</p>
+                    </a>
+                    <a href="how-it-works.html" class="quick-help-card">
+                        <i class="fas fa-cogs"></i>
+                        <h4>How It Works</h4>
+                        <p>Learn about our process</p>
+                    </a>
+                    <a href="resources.html" class="quick-help-card">
+                        <i class="fas fa-book"></i>
+                        <h4>Resources</h4>
+                        <p>Guides and templates</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>Rent<span class="logo-accent">Safe</span></span>
+                    </a>
+                    <p>Find verified houses for rent near you—fast, transparent, and stress-free.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>For Tenants</h4>
+                    <a href="search-properties.html">Search Properties</a>
+                    <a href="how-it-works.html">How It Works</a>
+                    <a href="safety-tips.html">Safety Tips</a>
+                    <a href="faqs.html">FAQs</a>
+                </div>
+                <div class="footer-links">
+                    <h4>For Landlords</h4>
+                    <a href="post-property.html">Post Property</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="verification.html">Verification</a>
+                    <a href="resources.html">Resources</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RentSafe Ghana. All rights reserved. <p>Designed & Developed by PH Technologies</p></p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .page-header { 
+            background: var(--gradient-primary); 
+            padding: 8rem 1.5rem 4rem; 
+            text-align: center; 
+            color: var(--white); 
+        }
+        .contact-header { 
+            background: linear-gradient(135deg, #0891b2 0%, #2563eb 100%); 
+        }
+        .page-header h1 { 
+            color: var(--white); 
+            font-size: 2.5rem; 
+            margin-bottom: 1rem; 
+        }
+        .page-header p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+        }
+        .contact-page { 
+            padding: 4rem 0; 
+            overflow-x: hidden;
+        }
+        .contact-page .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        .contact-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 3rem; 
+            margin-bottom: 4rem;
+            align-items: start;
+        }
+        .contact-form-container { 
+            background: #ffffff; 
+            padding: 2.5rem; 
+            border-radius: 1rem; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .contact-form-container h2 { 
+            margin-bottom: 0.5rem; 
+            color: #1e293b;
+            font-size: 1.75rem;
+        }
+        .contact-form-container > p { 
+            color: #64748b; 
+            margin-bottom: 2rem; 
+        }
+        .contact-form { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 1.25rem; 
+        }
+        .form-row { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 1rem; 
+        }
+        .form-group { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 0.5rem; 
+        }
+        .form-group label { 
+            font-weight: 600; 
+            color: #334155;
+            font-size: 0.95rem;
+        }
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            padding: 0.875rem 1rem; 
+            border: 2px solid #e2e8f0;
+            border-radius: 0.75rem; 
+            font-size: 1rem; 
+            transition: all 0.3s;
+            background: #ffffff;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            border-color: #2563eb; 
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        .contact-info { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 1.25rem;
+        }
+        .info-card { 
+            background: #ffffff; 
+            padding: 1.5rem; 
+            border-radius: 1rem; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .info-icon {
+            width: 50px; 
+            height: 50px; 
+            background: rgba(37, 99, 235, 0.1);
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        .info-icon i { 
+            font-size: 1.25rem; 
+            color: #2563eb; 
+        }
+        .info-card h4 { 
+            margin-bottom: 0.5rem; 
+            color: #1e293b;
+            font-size: 1.1rem;
+        }
+        .info-card p { 
+            color: #475569; 
+            font-size: 0.9rem; 
+            margin: 0; 
+            line-height: 1.8; 
+        }
+        .info-card .btn { 
+            margin-top: 1rem;
+            display: inline-block;
+        }
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+        }
+        .social-card { 
+            background: #f1f5f9; 
+            padding: 1.5rem; 
+            border-radius: 1rem; 
+            text-align: center; 
+        }
+        .social-card h4 { 
+            margin-bottom: 1rem; 
+            color: #1e293b;
+        }
+        .social-links-large { 
+            display: flex; 
+            justify-content: center; 
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+        .social-link {
+            width: 45px; 
+            height: 45px; 
+            border-radius: 50%;
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            color: white; 
+            font-size: 1.1rem; 
+            transition: transform 0.3s;
+            text-decoration: none;
+        }
+        .social-link:hover { 
+            transform: scale(1.1); 
+        }
+        .social-link.facebook { background: #1877f2; }
+        .social-link.twitter { background: #1da1f2; }
+        .social-link.instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .social-link.linkedin { background: #0077b5; }
+        .social-link.whatsapp { background: #25d366; }
+        
+        .map-section { 
+            margin-bottom: 4rem; 
+        }
+        .map-section h2 { 
+            text-align: center; 
+            margin-bottom: 2rem; 
+            color: #1e293b;
+        }
+        .map-container {
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .quick-help h2 { 
+            text-align: center; 
+            margin-bottom: 2rem;
+            color: #1e293b;
+        }
+        .quick-help-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 1.5rem; 
+        }
+        .quick-help-card {
+            background: #ffffff; 
+            padding: 2rem; 
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
+            text-align: center; 
+            transition: all 0.3s;
+            text-decoration: none;
+            display: block;
+        }
+        .quick-help-card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+        .quick-help-card i { 
+            font-size: 2.5rem; 
+            color: #2563eb; 
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .quick-help-card h4 { 
+            margin-bottom: 0.5rem; 
+            color: #1e293b;
+        }
+        .quick-help-card p { 
+            color: #64748b; 
+            font-size: 0.9rem; 
+            margin: 0; 
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 1024px) {
+            .contact-grid { 
+                grid-template-columns: 1fr; 
+                gap: 2rem;
+            }
+            .contact-info {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            .social-card {
+                grid-column: span 2;
+            }
+        }
+        @media (max-width: 768px) {
+            .contact-grid { 
+                grid-template-columns: 1fr; 
+            }
+            .form-row { 
+                grid-template-columns: 1fr; 
+            }
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            .social-card {
+                grid-column: span 1;
+            }
+            .page-header h1 {
+                font-size: 2rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .contact-form-container {
+                padding: 1.5rem;
+            }
+            .info-card {
+                padding: 1.25rem;
+            }
+        }
+    </style>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you within 24 hours.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

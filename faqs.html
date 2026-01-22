@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - RentSafe Ghana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>Rent<span class="logo-accent">Safe</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="index.html#listings">Listings</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-buttons">
+                <a href="index.html" class="btn btn-outline">Login</a>
+                <a href="index.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-question-circle"></i> Frequently Asked Questions</h1>
+            <p>Find answers to common questions about RentSafe</p>
+        </div>
+    </section>
+
+    <!-- FAQs Content -->
+    <section class="faqs-page">
+        <div class="container">
+            <!-- FAQ Categories -->
+            <div class="faq-categories">
+                <button class="faq-cat-btn active" data-category="general">
+                    <i class="fas fa-info-circle"></i> General
+                </button>
+                <button class="faq-cat-btn" data-category="tenants">
+                    <i class="fas fa-user"></i> For Tenants
+                </button>
+                <button class="faq-cat-btn" data-category="landlords">
+                    <i class="fas fa-building"></i> For Landlords
+                </button>
+                <button class="faq-cat-btn" data-category="payments">
+                    <i class="fas fa-credit-card"></i> Payments
+                </button>
+            </div>
+
+            <!-- General FAQs -->
+            <div class="faq-section active" id="general">
+                <h2>General Questions</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What is RentSafe?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>RentSafe is Ghana's trusted rental marketplace that connects tenants with verified landlords. We ensure all listings are authentic and all landlords are verified, making your house-hunting experience safe, transparent, and stress-free.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Is RentSafe free to use?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! RentSafe is completely free for tenants. You can search properties, contact landlords, and book inspections at no cost. Landlords may have optional premium features for enhanced visibility.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How does RentSafe verify landlords?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>All landlords must submit valid identification (Ghana Card, Passport, or Driver's License) during registration. Our admin team manually reviews and verifies each landlord before they can post listings. Verified landlords display a blue checkmark badge.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Which cities does RentSafe cover?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>RentSafe currently covers major cities in Ghana including Accra, Tema, Kumasi, Takoradi, Cape Coast, Tamale, and surrounding areas. We're constantly expanding to new locations.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I use RentSafe on my phone?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely! RentSafe is fully responsive and works perfectly on all devices—smartphones, tablets, and computers. A dedicated mobile app is coming soon!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tenant FAQs -->
+            <div class="faq-section" id="tenants">
+                <h2>For Tenants</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I search for properties?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Use our search bar to enter your preferred location, then filter by property type, price range, number of bedrooms, and amenities. You can also enable GPS to find properties near your current location.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I book a property inspection?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Click the "Book Inspection" button on any property listing. Select your preferred date and time, and the landlord will confirm the appointment. You'll receive notifications about your booking status.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Should I pay before seeing the property?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p><strong>No, never!</strong> RentSafe strictly enforces an "inspection-first" policy. Never pay any money before physically visiting and inspecting the property. Report any landlord who requests payment before inspection.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I contact a landlord?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>You can use our in-app messaging feature to chat directly with landlords. This keeps all communication documented and secure. Simply click "Chat with Landlord" on any listing.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What if I find a fake listing?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Click the "Report" button on the listing or contact our support team immediately. We take fraud seriously and will investigate all reports. The listing will be removed if found to be fraudulent.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Landlord FAQs -->
+            <div class="faq-section" id="landlords">
+                <h2>For Landlords</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I list my property?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>First, create a landlord account and complete verification. Then click "Post Property" and fill in the details: photos, location, price, amenities, and house rules. Submit for review, and your listing will go live within 24 hours after approval.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How long does verification take?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Landlord verification typically takes 24-48 hours. Ensure you submit a clear photo of your valid ID (Ghana Card, Passport, or Driver's License) to speed up the process.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How much does it cost to list a property?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Basic listings are free! We also offer premium packages for enhanced visibility, featured placement, and additional photos. See our <a href="pricing.html">pricing page</a> for details.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I manage multiple properties?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! Your landlord dashboard allows you to manage unlimited properties. You can add, edit, or remove listings, respond to inquiries, and track applications all in one place.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I screen tenants?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>When tenants apply, you can view their profile information. Use our in-app messaging to ask questions and request additional information. You can accept or decline applications through your dashboard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment FAQs -->
+            <div class="faq-section" id="payments">
+                <h2>Payments & Fees</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Does RentSafe handle rent payments?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Currently, rent payments are handled directly between tenants and landlords. However, we're developing a secure payment feature to make transactions safer. Stay tuned!</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What payment methods are accepted?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>For premium landlord features, we accept Mobile Money (MTN MoMo, Vodafone Cash, AirtelTigo Money), Visa/Mastercard, and bank transfers.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Are there any hidden fees?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>No hidden fees, ever! All costs are clearly displayed before you make any payment. Tenants use RentSafe completely free, and landlord fees are transparent and optional.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I get a refund?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Landlord subscription fees are refundable within 7 days if you're not satisfied. Contact our support team for refund requests. Note that rent payments made directly to landlords are not handled by RentSafe.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Still Have Questions -->
+            <div class="still-questions">
+                <i class="fas fa-headset"></i>
+                <h3>Still have questions?</h3>
+                <p>Our support team is here to help you 24/7</p>
+                <a href="contact.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-envelope"></i> Contact Support
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>Rent<span class="logo-accent">Safe</span></span>
+                    </a>
+                    <p>Find verified houses for rent near you—fast, transparent, and stress-free.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>For Tenants</h4>
+                    <a href="search-properties.html">Search Properties</a>
+                    <a href="how-it-works.html">How It Works</a>
+                    <a href="safety-tips.html">Safety Tips</a>
+                    <a href="faqs.html">FAQs</a>
+                </div>
+                <div class="footer-links">
+                    <h4>For Landlords</h4>
+                    <a href="post-property.html">Post Property</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="verification.html">Verification</a>
+                    <a href="resources.html">Resources</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RentSafe Ghana. All rights reserved. <p>Designed & Developed by PH Technologies</p></p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .page-header {
+            background: var(--gradient-primary);
+            padding: 8rem 1.5rem 4rem;
+            text-align: center;
+            color: var(--white);
+        }
+        .page-header h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .page-header h1 i {
+            margin-right: 0.5rem;
+        }
+        .page-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .faqs-page {
+            padding: 4rem 0;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .faq-categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        .faq-cat-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.5rem;
+            background: var(--white);
+            color: var(--gray-600);
+            border: 2px solid var(--gray-200);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .faq-cat-btn:hover,
+        .faq-cat-btn.active {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+        .faq-section {
+            display: none;
+        }
+        .faq-section.active {
+            display: block;
+        }
+        .faq-section h2 {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--gray-200);
+        }
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .faq-item {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+        .faq-question {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 1.5rem;
+            background: var(--white);
+            text-align: left;
+            font-weight: 600;
+            color: var(--gray-800);
+            transition: all 0.3s;
+        }
+        .faq-question:hover {
+            background: var(--gray-50);
+        }
+        .faq-question i {
+            transition: transform 0.3s;
+            color: var(--primary);
+        }
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+        .faq-answer p {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--gray-600);
+            line-height: 1.8;
+            margin: 0;
+        }
+        .faq-answer a {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+        .still-questions {
+            text-align: center;
+            padding: 3rem;
+            background: var(--gray-50);
+            border-radius: var(--radius-2xl);
+            margin-top: 4rem;
+        }
+        .still-questions i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .still-questions h3 {
+            margin-bottom: 0.5rem;
+        }
+        .still-questions p {
+            color: var(--gray-500);
+            margin-bottom: 1.5rem;
+        }
+    </style>
+
+    <script>
+        // FAQ Category Switching
+        document.querySelectorAll('.faq-cat-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.faq-cat-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const category = this.dataset.category;
+                document.querySelectorAll('.faq-section').forEach(section => {
+                    section.classList.remove('active');
+                });
+                document.getElementById(category).classList.add('active');
+            });
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const item = this.parentElement;
+                const wasActive = item.classList.contains('active');
+                
+                // Close all items
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                
+                // Open clicked item if it wasn't already open
+                if (!wasActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+            
+            const menuBtn = document.querySelector('.mobile-menu-btn i');
+            if (menuBtn) {
+                if (navLinks.classList.contains('active')) {
+                    menuBtn.classList.remove('fa-bars');
+                    menuBtn.classList.add('fa-times');
+                } else {
+                    menuBtn.classList.remove('fa-times');
+                    menuBtn.classList.add('fa-bars');
+                }
+            }
+        }
+    </script>
+</body>
+</html>

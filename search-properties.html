@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Properties - RentSafe Ghana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-home"></i>
+                <span>Rent<span class="logo-accent">Safe</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="index.html#listings">Listings</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-buttons">
+                <a href="index.html" class="btn btn-outline">Login</a>
+                <a href="index.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-search"></i> Search Properties</h1>
+            <p>Find your perfect home in Ghana with our advanced search tools</p>
+        </div>
+    </section>
+
+    <!-- Advanced Search Section -->
+    <section class="search-page-section">
+        <div class="container">
+            <div class="advanced-search-box">
+                <h2>Advanced Property Search</h2>
+                <form class="advanced-search-form">
+                    <div class="search-row">
+                        <div class="search-field">
+                            <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                            <input type="text" placeholder="Enter city, area, or neighborhood">
+                        </div>
+                        <div class="search-field">
+                            <label><i class="fas fa-home"></i> Property Type</label>
+                            <select>
+                                <option value="">All Types</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="house">House</option>
+                                <option value="studio">Studio / Single Room</option>
+                                <option value="duplex">Duplex</option>
+                                <option value="chamber">Chamber & Hall</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="search-row">
+                        <div class="search-field">
+                            <label><i class="fas fa-coins"></i> Min Price (GH₵)</label>
+                            <input type="number" placeholder="0">
+                        </div>
+                        <div class="search-field">
+                            <label><i class="fas fa-coins"></i> Max Price (GH₵)</label>
+                            <input type="number" placeholder="10000">
+                        </div>
+                    </div>
+                    <div class="search-row">
+                        <div class="search-field">
+                            <label><i class="fas fa-bed"></i> Bedrooms</label>
+                            <select>
+                                <option value="">Any</option>
+                                <option value="1">1 Bedroom</option>
+                                <option value="2">2 Bedrooms</option>
+                                <option value="3">3 Bedrooms</option>
+                                <option value="4">4+ Bedrooms</option>
+                            </select>
+                        </div>
+                        <div class="search-field">
+                            <label><i class="fas fa-bath"></i> Bathrooms</label>
+                            <select>
+                                <option value="">Any</option>
+                                <option value="1">1 Bathroom</option>
+                                <option value="2">2 Bathrooms</option>
+                                <option value="3">3+ Bathrooms</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="search-row">
+                        <div class="search-field full-width">
+                            <label><i class="fas fa-list"></i> Amenities</label>
+                            <div class="amenities-checkboxes">
+                                <label class="checkbox-item"><input type="checkbox"> <span>WiFi</span></label>
+                                <label class="checkbox-item"><input type="checkbox"> <span>Parking</span></label>
+                                <label class="checkbox-item"><input type="checkbox"> <span>AC</span></label>
+                                <label class="checkbox-item"><input type="checkbox"> <span>Security</span></label>
+                                <label class="checkbox-item"><input type="checkbox"> <span>Pool</span></label>
+                                <label class="checkbox-item"><input type="checkbox"> <span>Gym</span></label>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-block">
+                        <i class="fas fa-search"></i> Search Properties
+                    </button>
+                </form>
+            </div>
+
+            <!-- Popular Locations -->
+            <div class="popular-locations">
+                <h3>Popular Locations in Ghana</h3>
+                <div class="locations-grid">
+                    <a href="#" class="location-card">
+                        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=400" alt="East Legon">
+                        <div class="location-info">
+                            <h4>East Legon, Accra</h4>
+                            <span>150+ Properties</span>
+                        </div>
+                    </a>
+                    <a href="#" class="location-card">
+                        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400" alt="Osu">
+                        <div class="location-info">
+                            <h4>Osu, Accra</h4>
+                            <span>120+ Properties</span>
+                        </div>
+                    </a>
+                    <a href="#" class="location-card">
+                        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400" alt="Tema">
+                        <div class="location-info">
+                            <h4>Tema</h4>
+                            <span>200+ Properties</span>
+                        </div>
+                    </a>
+                    <a href="#" class="location-card">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=400" alt="Kumasi">
+                        <div class="location-info">
+                            <h4>Kumasi</h4>
+                            <span>180+ Properties</span>
+                        </div>
+                    </a>
+                    <a href="#" class="location-card">
+                        <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?w=400" alt="Spintex">
+                        <div class="location-info">
+                            <h4>Spintex Road</h4>
+                            <span>90+ Properties</span>
+                        </div>
+                    </a>
+                    <a href="#" class="location-card">
+                        <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=400" alt="Airport">
+                        <div class="location-info">
+                            <h4>Airport Residential</h4>
+                            <span>75+ Properties</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>Rent<span class="logo-accent">Safe</span></span>
+                    </a>
+                    <p>Find verified houses for rent near you—fast, transparent, and stress-free.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>For Tenants</h4>
+                    <a href="search-properties.html">Search Properties</a>
+                    <a href="how-it-works.html">How It Works</a>
+                    <a href="safety-tips.html">Safety Tips</a>
+                    <a href="faqs.html">FAQs</a>
+                </div>
+                <div class="footer-links">
+                    <h4>For Landlords</h4>
+                    <a href="post-property.html">Post Property</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="verification.html">Verification</a>
+                    <a href="resources.html">Resources</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RentSafe Ghana. All rights reserved. <p>Designed & Developed by PH Technologies</p></p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .page-header {
+            background: var(--gradient-primary);
+            padding: 8rem 1.5rem 4rem;
+            text-align: center;
+            color: var(--white);
+        }
+        .page-header h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .page-header h1 i {
+            margin-right: 0.5rem;
+        }
+        .page-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .search-page-section {
+            padding: 4rem 0;
+            background: var(--gray-50);
+        }
+        .advanced-search-box {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 4rem;
+        }
+        .advanced-search-box h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .advanced-search-form {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .search-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .search-field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .search-field.full-width {
+            grid-column: span 2;
+        }
+        .search-field label {
+            font-weight: 600;
+            color: var(--gray-700);
+        }
+        .search-field label i {
+            color: var(--primary);
+            margin-right: 0.5rem;
+        }
+        .search-field input,
+        .search-field select {
+            padding: 0.875rem 1rem;
+            border: 2px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            font-size: 1rem;
+        }
+        .search-field input:focus,
+        .search-field select:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+        .amenities-checkboxes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+        }
+        .popular-locations h3 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .location-card {
+            position: relative;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            height: 200px;
+            display: block;
+        }
+        .location-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .location-card:hover img {
+            transform: scale(1.1);
+        }
+        .location-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1.5rem;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: var(--white);
+        }
+        .location-info h4 {
+            color: var(--white);
+            margin-bottom: 0.25rem;
+        }
+        .location-info span {
+            font-size: 0.875rem;
+            opacity: 0.9;
+        }
+        @media (max-width: 768px) {
+            .search-row {
+                grid-template-columns: 1fr;
+            }
+            .search-field.full-width {
+                grid-column: span 1;
+            }
+        }
+    </style>
+    
+    <script>
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+            
+            const menuBtn = document.querySelector('.mobile-menu-btn i');
+            if (menuBtn) {
+                if (navLinks.classList.contains('active')) {
+                    menuBtn.classList.remove('fa-bars');
+                    menuBtn.classList.add('fa-times');
+                } else {
+                    menuBtn.classList.remove('fa-times');
+                    menuBtn.classList.add('fa-bars');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
